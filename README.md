@@ -56,7 +56,7 @@ Curated by [Tivrin](https://tivrin.com) — indexing `600,000+` open roles acros
 
 - [Tivrin Notice Period, Last Working Day & Buyout Calculator](https://tivrin.com/tools/notice-period) - Calculates exact last working day, buyout cost in `USD`/`INR`/`AED`/`GBP`/`EUR`, and copy-ready resignation and early-release scripts.
 - [UK Statutory Redundancy & Severance Pay Calculator](https://www.gov.uk/calculate-your-redundancy-pay) - Official UK GOV.UK statutory redundancy entitlement calculator based on age, weekly pay, and tenure.
-- [UAE Official End-of-Service Gratuity Rules](https://u.ae/en/information-and-services/jobs/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector) - Official UAE Government reference for private-sector gratuity calculation (21 days basic wage for first 5 years, 30 days thereafter).
+- [UK Statutory Notice Period Guidance](https://www.gov.uk/handing-in-your-notice) - Official UK GOV.UK statutory notice period minimums, resignation rules, and notice pay entitlements.
 
 ## ATS Resume, JD Match & Outreach Tools
 
