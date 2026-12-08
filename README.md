@@ -5,7 +5,7 @@
 
 A curated directory of **zero-sign-in** career, compensation, Purchasing Power Parity (PPP) relocation, official tax, gratuity / full-and-final (FnF), notice period, ATS resume, and offer negotiation calculators and open-source utilities.
 
-Curated by [Tivrin](https://tivrin.com) — indexing `600,000+` open roles across `33,000+` employers' own career sites.
+Curated by [Tivrin](https://tivrin.com) — indexing `465,000+` open roles across `34,000+` employers in `21+` global markets.
 
 ## Contents
 
@@ -84,10 +84,13 @@ Curated by [Tivrin](https://tivrin.com) — indexing `600,000+` open roles acros
 
 ## Open Career APIs, MCP Servers & Feeds
 
-- [Tivrin Public Zero-Auth MCP Server](https://github.com/Tivrin/tivrin-mcp-server) - Streamable HTTP MCP server (`https://tivrin.com/mcp/public`, Official MCP Registry `io.github.Tivrin/tivrin-mcp-server`) exposing live job search and stated-pay benchmarks to Claude, Cursor, ChatGPT, Windsurf, VS Code, and Cline.
+- [Tivrin Public Zero-Auth MCP Server](https://github.com/Tivrin/tivrin-mcp-server) - Streamable HTTP MCP server (<a href="https://tivrin.com/mcp/public"><code>https://tivrin.com/mcp/public</code></a>, Official MCP Registry `io.github.Tivrin/tivrin-mcp-server`) exposing live job search and stated-pay benchmarks to Claude, Cursor, ChatGPT, Windsurf, VS Code, and Cline.
+- [Tivrin 2026 Hiring Pulse Report](https://tivrin.com/reports/hiring-pulse-2026) - Open 2026 labor-market report on hiring velocity, remote elasticity, and employer-stated pay benchmarks across 21+ global markets.
+- [Tivrin 1-Click Autofill Extension](https://tivrin.com/extension) - Browser extension for Chrome, Edge, Firefox, and Opera autofilling Workday, Greenhouse, Lever, Ashby, and employer career portals.
+- [Tivrin Desktop & Mobile Apps Download](https://tivrin.com/download) - Official Web, iOS, Android, and extension downloads from Tivrin.
 - [Tivrin Public OpenAPI 3.1 Spec](https://tivrin.com/openapi.json) - Machine-readable zero-auth OpenAPI 3.1 schema for live job search, stated-salary medians, employer search, and SVG hiring badges.
 - [Tivrin Live Jobs Widget & 8 Public RSS Feeds](https://tivrin.com/widgets) - Embeddable job boards and 8 topic RSS/Atom/JSON feeds (`remote`, `tech`, `ai-ml`, `finance`, `freshers`, `internships`, `gulf`, `global`).
-- [Tivrin Verified Hiring SVG Badge Builder](https://tivrin.com/employers/badge) - Generates real-time Markdown, HTML, and Notion SVG badges (`https://tivrin.com/api/badge/hiring/<slug>`) for 33,000+ employers.
+- [Tivrin Verified Hiring SVG Badge Builder](https://tivrin.com/employers/badge) - Generates real-time Markdown, HTML, and Notion SVG badges (`https://tivrin.com/api/badge/hiring/<slug>`) for 34,000+ employers.
 - [Tivrin n8n, Make, Activepieces, Pipedream & Zapier Workflows](https://github.com/Tivrin/tivrin-n8n-zapier-make-workflows) - Importable job-alert and salary-monitoring workflow templates consuming Tivrin's public MCP, OpenAPI, and RSS endpoints.
 
 ## License
